@@ -56,4 +56,23 @@
     flex-wrap: wrap;
     justify-content: center;
   }
+
+  .img-tokyo-item {
+    width: 588px;
+    height: 452px;
+  }
+
+  .img-osaka-item {
+    width: 588px;
+    height: 452px;
+  }
+
+  .item p {
+    width: 588px;
+    height: 128px;
+  }
+
+  .item.tokyo p {
+    height: 128px;
+  }
 }
