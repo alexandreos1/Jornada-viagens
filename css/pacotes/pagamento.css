@@ -1,0 +1,49 @@
+.pagamento {
+  margin: 0;
+}
+
+.pagamento header {
+  display: block;
+  background: transparent;
+  position: static;
+  margin-bottom: 24px;
+  padding: 0;
+}
+
+.pagamento .section-title {
+  width: 280px;
+  margin: 0 auto;
+  padding: 0;
+  height: auto;
+}
+
+.pagamento .texto-content {
+  width: auto;
+}
+
+.pagamento .section-title hr {
+  margin: 16px auto 32px;
+}
+
+.pagamento .texto-content header h3 {
+  font-size: 40px;
+}
+
+.pagamento .texto-content header h4 {
+  font-size: 28px;
+  font-weight: var(--title-weight);
+}
+
+.pagamento .texto-content p {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+  line-height: 32px;
+}
+
+.pagamento .texto-content .button {
+  box-sizing: border-box;
+  display: block;
+  width: 312px;
+  border-radius: 8px;
+  text-align: center;
+}
