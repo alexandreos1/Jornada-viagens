@@ -40,10 +40,36 @@
   line-height: 32px;
 }
 
-.pagamento .texto-content .button {
-  box-sizing: border-box;
+.pagamento .texto-content a {
   display: block;
   width: 312px;
   border-radius: 8px;
   text-align: center;
+  margin: 0 auto;
+}
+
+.imagem.casa {
+  background-image: url(/jornada-viagens/img/img-casa-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.luz {
+  background-image: url(/jornada-viagens/img/img-luz-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.pessoa {
+  background-image: url(/jornada-viagens/img/img-pessoa-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.pessoa {
+  grid-column: span 2;
+}
+
+.imagem-content {
+  margin-top: 24px;
 }
