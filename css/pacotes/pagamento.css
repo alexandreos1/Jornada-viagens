@@ -1,0 +1,111 @@
+.pagamento {
+  margin: 0;
+}
+
+.pagamento header {
+  display: block;
+  background: transparent;
+  position: static;
+  margin-bottom: 24px;
+  padding: 0;
+}
+
+.pagamento .section-title {
+  width: 280px;
+  margin: 0 auto;
+  padding: 0;
+  height: auto;
+}
+
+.pagamento .texto-content {
+  width: auto;
+}
+
+.pagamento .section-title hr {
+  margin: 16px auto 32px;
+}
+
+.pagamento .texto-content header h3 {
+  font-size: 40px;
+}
+
+.pagamento .texto-content header h4 {
+  font-size: 28px;
+  font-weight: var(--title-weight);
+}
+
+.pagamento .texto-content p {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+  line-height: 32px;
+}
+
+.pagamento .texto-content a {
+  display: block;
+  width: 312px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.imagem.casa {
+  background-image: url(/jornada-viagens/img/img-casa-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.luz {
+  background-image: url(/jornada-viagens/img/img-luz-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.pessoa {
+  background-image: url(/jornada-viagens/img/img-pessoa-mobile.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.imagem.pessoa {
+  grid-column: span 2;
+}
+
+.imagem-content {
+  margin-top: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    margin: 0px 60px 88px 60px;
+  }
+
+  .pagamento .texto-content a {
+    margin: 0;
+  }
+
+  .imagem.casa {
+    background-image: url(/jornada-viagens/img/img-casa-tablet.png);
+  }
+
+  .imagem.luz {
+    background-image: url(/jornada-viagens/img/img-luz-tablet.png);
+  }
+
+  .imagem.pessoa {
+    background-image: url(/jornada-viagens/img/img-pessoa-tablet.png);
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .container {
+    margin: 0px 121.5px 104px 121.5px;
+  }
+
+  .container.pagamento-conteudo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 23px;
+  }
+}
