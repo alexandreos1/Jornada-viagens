@@ -73,3 +73,39 @@
 .imagem-content {
   margin-top: 24px;
 }
+
+@media screen and (min-width: 768px) {
+  .container {
+    margin: 0px 60px 88px 60px;
+  }
+
+  .pagamento .texto-content a {
+    margin: 0;
+  }
+
+  .imagem.casa {
+    background-image: url(/jornada-viagens/img/img-casa-tablet.png);
+  }
+
+  .imagem.luz {
+    background-image: url(/jornada-viagens/img/img-luz-tablet.png);
+  }
+
+  .imagem.pessoa {
+    background-image: url(/jornada-viagens/img/img-pessoa-tablet.png);
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .container {
+    margin: 0px 121.5px 104px 121.5px;
+  }
+
+  .container.pagamento-conteudo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 23px;
+  }
+}
